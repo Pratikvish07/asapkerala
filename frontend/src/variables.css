@@ -1,0 +1,23 @@
+:root {
+  --primary: #165C3F;
+  --primary-dark: #0F3D29;
+  --primary-600: #114D34;
+  --primary-700: #0F3D29;
+  --primary-50: #E8F5EE;
+  --primary-100: #C8E6D5;
+  --gold: #C8A456;
+  --gold-dark: #A68A45;
+  --gold-50: #FDF8ED;
+  --gold-100: #F5EBCE;
+  --accent: #E65100;
+  --accent-dark: #BF4300;
+  --accent-50: #FFF3E0;
+  --surface: #F8F9FA;
+  --slate-900: #0F172A;
+  --grayBorder: #E2E8F0;
+  --border-light: #F1F5F9;
+  --slate-300: #CBD5E1;
+  --slate-500: #94A3B8;
+  --slate-600: #475569;
+  --slate-700: #334155;
+}
